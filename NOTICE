@@ -1,0 +1,122 @@
+# NOTICE
+
+This package (`CriticalLineZeros`) is distributed under the Apache License,
+Version 2.0. See [`LICENSE`](LICENSE) for the full text.
+
+It contains material from several upstream developments, attributed below.
+Each part remains available under the license stated for it.
+
+## 1. Max Petersen (@mvp593)
+
+Copyright (c) 2026 Max Petersen (@mvp593).
+
+Licensed under the Apache License, Version 2.0 (see [`LICENSE`](LICENSE)).
+
+Applies to:
+
+- `Submission.lean`
+- `Submission/BHBLeaderboard.lean`
+- the Lean `v4.33.0-rc2` / Mathlib
+  `51e6992efd06126df61a496bebf8f49482a4e129` compatibility port edits made
+  to the vendored sources in this package
+
+## 2. Anthropic PBC — trusted statement and `Submission/Zeta23/`
+
+Copyright (c) 2026 Anthropic, PBC.
+
+The definition layer in `Submission/CriticalLineZerosStatement.lean` is copied
+byte for byte from Anthropic's `zeta23/Challenge.lean` at
+`16a5ce41304fcdaea4e0be7c132e1c361dc26da5`, followed by Big O Speedrun's
+parameterized `Bound` definition. The `Submission/Zeta23/` files are taken from
+the `zeta23` development at that same commit:
+
+- <https://github.com/anthropics/formal-math/tree/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/zeta23>
+
+Licensed under the Apache License, Version 2.0:
+
+- <https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/zeta23/LICENSE>
+
+This includes `Submission/Zeta23/FromPNTPlus/`, which is derived from:
+
+- `PrimeNumberTheoremAnd` by Alex Kontorovich and contributors,
+  <https://github.com/AlexKontorovich/PrimeNumberTheoremAnd>, licensed under
+  the Apache License, Version 2.0; and
+- `mathlib4`, <https://github.com/leanprover-community/mathlib4>, licensed
+  under the Apache License, Version 2.0.
+
+## 3. Kristian Muri Knausgård — `Submission/BHBFull.lean`
+
+Copyright (c) Kristian Muri Knausgård (@kristianmk).
+
+This is the Bui–Heath-Brown proof from the Riemann.fail submission
+[`knausgard-rh-bui-heath-brown`](https://github.com/josusanmartin/riemann/tree/main/submissions/knausgard-rh-bui-heath-brown).
+The submission metadata identifies this file as Apache-2.0. The repository-level
+[`LICENSE`](https://github.com/josusanmartin/riemann/blob/main/LICENSE) is MIT;
+its required permission notice is reproduced below. Both source-level license
+notices are retained here to record the discrepancy.
+
+Source repository:
+
+- <https://github.com/josusanmartin/riemann>
+
+Repository-level MIT License:
+
+- <https://github.com/josusanmartin/riemann/blob/main/LICENSE>
+
+MIT License permission notice, as required for redistribution:
+
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## 4. `Submission/GRH/`
+
+`Submission/GRH/` is the compact edition of Levent Alpöge's Lean 4 proof of
+the Generalized Riemann Hypothesis, taken from `lsernau/grh-lean` at commit
+`72fead102f663d5c7a407964a13dc0cf9d977207`:
+
+- <https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207>
+
+Licensed under the Apache License, Version 2.0:
+
+- <https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/LICENSE>
+
+Ported to Lean `v4.33.0-rc2` and Mathlib
+`51e6992efd06126df61a496bebf8f49482a4e129` by Max Petersen (@mvp593).
+Those port edits are licensed under the Apache License, Version 2.0 (see
+[`LICENSE`](LICENSE)).
+
+## 5. Kristian Muri Knausgård (@kristianmk) — `Submission/PublicKnausgard.lean`
+
+Adapted from the Apache-2.0 submission
+[`knausgard-rh-localised-simple-71338`](https://github.com/josusanmartin/riemann/tree/9761d1217224bb97841ad74b9dc44481e448d98b/submissions/knausgard-rh-localised-simple-71338)
+by Kristian Muri Knausgård. The port unpacks the original proof source and
+adapts imports and proof scripts to this package's Lean and Mathlib versions.
+
+## 6. Lean 4 and Mathlib
+
+This package depends on:
+
+- Lean 4, version `v4.33.0-rc2`, <https://github.com/leanprover/lean4>,
+  licensed under the Apache License, Version 2.0;
+- Mathlib, commit `51e6992efd06126df61a496bebf8f49482a4e129`,
+  <https://github.com/leanprover-community/mathlib4>, licensed under the
+  Apache License, Version 2.0; and
+- their transitive dependencies as pinned in `lake-manifest.json`
+  (Apache-2.0, except `Cli`, which is licensed under the MIT License).
