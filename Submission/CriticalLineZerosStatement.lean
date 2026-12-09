@@ -144,6 +144,6 @@ with the constant `2 - 1 / cMT` replaced by `c`.
 The controller substitutes an exact positive rational for `c`. Larger values are better. A claim
 at `c` also gives every smaller coefficient. -/
 def Bound (c : ℚ) : Prop :=
-  ∀ ε > 0, ∃ T₀ : ℝ, ∀ T ≥ T₀, ((c : ℝ) - ε) * (Ncount 0 T : ℝ) ≤ N0simple 0 T
+  ∀ ε > 0, ∃ T₀ : ℝ, ∀ T ≥ T₀, ((c : ℝ) - ε) * (Ncount 0 T : ℝ) ≤ N0simple 0 T + 0
 
 end BigOSpeedrun.CriticalLineZeros
